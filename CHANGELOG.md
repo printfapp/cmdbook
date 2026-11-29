@@ -1,8 +1,13 @@
 # Changelog
 
+## 1.20.0
+
+- Fixed bugs.
+
 ## 1.19.0
 
 - Folder Editor now has Cancel and Save. Changes, including Secrets and variable renames, apply only when you save.
+- Quick Access can open files, folders and apps outside your home folder, such as external drives and apps in /Applications.
 - Fixed bugs.
 
 ## 1.18.1

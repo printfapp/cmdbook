@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.21.0
+
+- Automations: "Repeat every" schedules (with an optional start time), "Every N minutes / hours" in the cron builder, and a "Turn off after a successful run" option for scheduled commands.
+- Automations can notify you when a command becomes healthy.
+- Fixed bugs.
+
 ## 1.20.0
 
 - Fixed bugs.
